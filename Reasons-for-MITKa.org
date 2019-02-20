@@ -1,0 +1,53 @@
+*STATISTIC*
+
+Big countries like China and India are big contributors to the pollution of the world, but they slowly are developing b their recycling industry.
+Most of all, we pay attention to countries that are very polluted, then our product will make life easier and help to save the environment.
+  
+The 20 countries with the most polluted urban areas 
+1.	Pakistan - average PM 2.5 concentration: 115.7
+2.	Qatar - 92.4
+3.	Afghanistan – 86
+4.	Bangladesh - 83.3
+5.	Egypt – 73
+6.	UAE – 64
+7.	Mongolia - 61.8
+8.	India - 60.6
+9.	Bahrain - 56.1
+10.	Nepal – 50
+11.	Ghana – 49
+12.	Jordan – 48
+13.	China - 41.4
+14.	Senegal – 40
+15.	Turkey - 39.1
+16.	Bulgaria - 38.6
+17.	Mauritius - 38.1
+18.	Peru – 38
+19.	Serbia - 35.8
+20.	Iran - 34.2
+In recent years much focus has been placed on recycling efforts as a way of reducing the damaging impact of waste on the environment. The National Environmental Management Act (NEMA) of 1998 states that “…waste is to be avoided, or where it cannot be altogether avoided, minimised and reused or recycled where possible or otherwise disposed of in a responsible manner”. 
+
+*The percentage of pollution in the world:*
+
+1. China (30%) The world’s most populated country has an enormous export market, which has seen its industry grow to become a serious danger to the planet. In just five provinces, which that host most of these industries, more dioxide is emitted than in any other country in the world. As a consequence, Beijing has experienced, in recent years, constant red alerts for environmental pollution. 
+2. United States (15%) The world’s biggest industrial and commercial power. Although in recent times it has led the most important initiatives to combat climate change, in practice the great majority have been shown to be insufficient. Neither are its pollution levels limited to big cities; many rural areas are also beginning to notice the consequences. 
+3. India (7%) Fourteen out of the world’s 15 most contaminated cities are in India, says the World Health Organization. The country has had a law protecting air quality since 1981, but the burning of fossil fuels has grown significantly and as a consequence India occupies third place in the ranking of the most polluting countries in the world. 
+4. Russia (5%) The biggest country in the world geographically appears in this ranking for its high dependence on products such as oil, coal, gas and fossil fuels. Also, in the past few decades, it has experienced several environmental emergencies and has high levels of deforestation and animal hunting. 
+5. Japan (4%) Finally, the other great Asian power after China completes the list. Japan is the biggest consumer of fossil fuels in the world and the fifth largest emitter of greenhouse gases. This situation is due to its high level of urban development and industry that seems to care little for nature.
+
+*RECYCLE SYSTEM IN DIFFERENT COUNTRIES*
+
+Big countries like China and India are big contributors to the pollution of the world, but they slowly are developing their recycling industry. Turkey is only recycling 1 % of their waste material but works to improve their waste management.
+We are group of students in KAUST, SA working on GLOBAL PROBLEMS. We are from different regions: Brazil (South America), Denmark (Western Europe), Ukraine (Eastern Europe), Taiwan (East Asia). Tha main idea – to implement our product in different underdeveloped countries.
+ 
+ In Saudi Arabia, recycling is in the early stages, it is mostly cardboard and metals that are being recycled at the moment. In countries as Germany, Austria and South Korea, the amount of recycled waste is high (over 50 % of total waste in the country). Actions in these countries are for example separate collection of recyclable materials. Moreover, some countries, like Sweden, are buying garbage from others, for transforming it into energy.
+To placate shareholders and shoppers, American companies are promising to use more recycled materials in their products.
+Latin America has one of the highest rates of urbanization in the world. In Latin America, there is a great opportunity to increase recycling rates by using labour-intensive solutions, which create jobs and support the development of a better urban environment in the cities.
+East Asia is producing waste faster than any other region in the world. Plastic trash stemming from this waste pollutes rivers, coasts, and oceans. Countries in the region are taking action to tackle this growing problem. Eight million tons of plastics are dumped in the ocean each year – that is about one truck of garbage per minute. The same research lists China, Indonesia, Philippines and Vietnam – all in East Asia – as countries dumping the most plastic waste. 
+In Africa, recycle system is even worse. But there is not such a large number of waste. In Southern Africa and in developed countries, several projects on plastic recycling have been introduced. 
+
+*POTENTIAL MATERIALS FOR SIMULAR APPLICATION*
+
+In our project we work mainly with cooper but it can be replaced by another conductor (aluminium, platinum, gold, silver steel etc.). It depends on location and materials each country.
+
+Antenna can be made in different ways to. Can be used paper, sputtering, inkjet, laser, scriber or drawing, cutter. Can be also used RFID method for all that system
+Overview of materials for coil
