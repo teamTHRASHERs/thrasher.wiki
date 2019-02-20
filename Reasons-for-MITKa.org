@@ -49,5 +49,4 @@ In Africa, recycle system is even worse. But there is not such a large number of
 
 In our project we work mainly with cooper but it can be replaced by another conductor (aluminium, platinum, gold, silver steel etc.). It depends on location and materials each country.
 
-Antenna can be made in different ways to. Can be used paper, sputtering, inkjet, laser, scriber or drawing, cutter. Can be also used RFID method for all that system
-Overview of materials for coil
+Antenna can be made in different ways to. Can be used paper, sputtering, inkjet, laser, scriber or drawing, cutter. RFID method can be also used 
